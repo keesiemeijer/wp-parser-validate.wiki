@@ -13,7 +13,7 @@ These are the things that are currently validated:
 * Hook names should not be concatenated.
 
 ### Warnings
-Warnings are given when your code or documentation could be improved.
+Warnings are given when your code or documentation could be improved upon.
 
 * The `@param` variable name for each parameter (variable) should be the same as the parameter.
 * The `@return` tag should not use the value `void`. It should be omitted.
