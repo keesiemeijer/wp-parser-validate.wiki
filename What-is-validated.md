@@ -3,7 +3,7 @@ These are the things that are validated:
 * The DocBlock should not be missing.
 * The DocBlock description should not be empty.
 * The DocBlock should have a `@since` tag.
-* The @since tag should have a valid WordPress version (3 digits, Mu or Unknown).
+* The `@since` tag should have a valid WordPress version (3 digits, Mu or Unknown).
 * The number of `@param` docs should match the actual number of parameters.
 * The `@param` name for each parameter should be the same as the parameter.
 * The `@param` description for each parameter should not be empty.
