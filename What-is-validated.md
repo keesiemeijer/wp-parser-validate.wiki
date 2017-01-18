@@ -1,4 +1,3 @@
-### Validation Rules
 These are the things that are currently validated:
 
 * The DocBlock should not be missing.
@@ -16,6 +15,6 @@ These are the things that are currently validated:
 Notices are given when your code or documentation could be improved upon.
 
 * The `@param` variable name for each parameter (variable) should be the same as the parameter.
-* The `@return` tag should not use the value `void`. It should be omitted.
+* `@return` tags with value 'void' can be omitted.
 * Hook names should be succinct (i.e. not using object properties or array values).
 
