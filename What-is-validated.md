@@ -15,7 +15,7 @@ These are the things that are currently validated:
 ### Warnings
 Warnings are given when your code or documentation could be improved.
 
-* The `@param` variable name for each parameter should be the same as the parameter (variable name).
+* The `@param` variable name for each parameter (variable) should be the same as the parameter.
 * The `@return` tag should not use the value `void`. It should be omitted.
 * Hook names should be succinct (i.e. not using object properties or array values).
 
